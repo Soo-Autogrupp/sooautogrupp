@@ -7,6 +7,17 @@ export default function Header() {
 
   return (
     <header>
+      <div className="bg-gradient-to-r from-red-700 via-red-600 to-green-700 text-white">
+        <div className="container mx-auto px-4">
+          <div className="flex items-center justify-center gap-2 py-2">
+            <span aria-hidden="true">🎄</span>
+            <p className="text-xs md:text-sm font-medium text-center leading-relaxed">
+              Puhkame 21 - 27 detsember ja 1. jaanuar, 28 - 31 detsember oleme avatud. Häid pühi!
+            </p>
+            <span aria-hidden="true">🎉</span>
+          </div>
+        </div>
+      </div>
       <div className="bg-white shadow-md">
       <div className="container mx-auto px-4">
         {/* Top bar */}
